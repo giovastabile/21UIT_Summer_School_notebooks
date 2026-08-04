@@ -1,4 +1,4 @@
-This is the exercise material that comes with the [https://www.uitonline.it/21th-uit-summer-school/](https://www.uitonline.it/21th-uit-summer-school/)
+This is the exercise material that comes with the [21st UIT Summer School](https://www.uitonline.it/21th-uit-summer-school/)
 
 [image example](https://colab.research.google.com/github/giovastabile/21UIT_Summer_School/blob/main/LESSON_1/image.ipynb)
 
